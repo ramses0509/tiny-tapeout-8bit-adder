@@ -1,7 +1,7 @@
 # Tiny Tapeout project information
 project:
   title: "8-bit Ripple Carry Adder"
-  author: "Tu nombre completo"
+  author: "Aldana Arias Ramses Vladimir"
   discord: ""
   description: "8-bit ripple carry adder"
   language: "Verilog"
